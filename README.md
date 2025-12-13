@@ -16,19 +16,21 @@ Both libraries implement the **Variational Quantum Circuit (VQC)** model using a
 ---
 ## Benchmark Results
 
-### Confusion Matrix
-![Confusion Matrix](confusion_matrix.jpg)
+### Extended Training: Qulacs vs Qulacs-Osaka (1000 Epochs, 4Q 3L)
+![Extended Training: Qulacs vs Qulacs-Osaka (1000 Epochs, 4Q 3L)](Extended%20Training%3A%20Qulacs%20vs%20Qulacs-Osaka%20(1000%20Epochs%2C%204Q%203L).jpg)
 
-This shows the confusion matrix for the classification performance on the test set.
+This plot shows the extended training performance over **1000 epochs** for both Qulacs and Qulacs-Osaka with 4 qubits and 3 layers.
 
-### Training Curves (Qulacs vs Qulacs-Osaka)
-![Training Curve 1](training_curve_1.jpg)
+### Qulacs vs Qulacs-Osaka: Performance Benchmark
+![Qulacs vs Qulacs-Osaka: Performance Benchmark](Qulacs%20vs%20Qulacs-Osaka%3A%20Performance%20Benchmark.jpg)
 
-This is the training curve for **Qulacs** showing the accuracy over time.
+This figure compares the **performance** (speed and accuracy) of **Qulacs** and **Qulacs-Osaka** during training.
 
-![Training Curve 2](training_curve_2.jpg)
+### Training Curves: Qulacs vs Qulacs-Osaka Across Architectures
+![Training Curves: Qulacs vs Qulacs-Osaka Across Architectures](Training%20Curves%3A%20Qulacs%20vs%20Qulacs-Osaka%20Across%20Architectures.jpg)
 
-This is the training curve for **Qulacs-Osaka** showing the accuracy over time.
+This shows the **training curves** for both frameworks, illustrating accuracy over time across different network architectures.
+
 ---
 ## Libraries Compared
 
