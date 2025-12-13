@@ -14,7 +14,22 @@ In this project, we compare the performance of the two libraries, **Qulacs** and
 Both libraries implement the **Variational Quantum Circuit (VQC)** model using a **feature map** encoding classical data and variational layers for model training. The model is evaluated on the **Moons dataset** for binary classification tasks.
 
 ---
+## Benchmark Results
 
+### Confusion Matrix
+![Confusion Matrix](confusion_matrix.jpg)
+
+This shows the confusion matrix for the classification performance on the test set.
+
+### Training Curves (Qulacs vs Qulacs-Osaka)
+![Training Curve 1](training_curve_1.jpg)
+
+This is the training curve for **Qulacs** showing the accuracy over time.
+
+![Training Curve 2](training_curve_2.jpg)
+
+This is the training curve for **Qulacs-Osaka** showing the accuracy over time.
+---
 ## Libraries Compared
 
 ### Qulacs
