@@ -75,10 +75,8 @@ The model consists of:
 
 ---
 
-## Usage
+## Open the notebook
 
-1. Clone the repository:
+- [Qulacs vs qulacs-osaka benchmark.ipynb](Qulacs%20vs%20qulacs-osaka%20benchmark.ipynb)
 
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/qulacs-vs-qulacs-osaka-benchmark.git
-   cd qulacs-vs-qulacs-osaka-benchmark
+Use the GitHub notebook viewer or a Linux checkout. The plot filenames contain colons, which Windows cannot check out directly.
